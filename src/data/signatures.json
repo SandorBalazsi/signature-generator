@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "tags": ["monday", "morning"],
+    "content": {
+      "en": "Sent before my brain officially clocked in.",
+      "de": "Gesendet, bevor mein Gehirn offiziell eingecheckt hat.",
+      "ch": "Gschickt, bevor mis Hirni offiziell aagfange hät."
+    }
+  },
+  {
+    "id": 2,
+    "tags": ["monday", "survival"],
+    "content": {
+      "en": "Written in survival mode. Please lower expectations accordingly.",
+      "de": "Verfasst im Überlebensmodus. Bitte Erwartungen entsprechend senken.",
+      "ch": "Gschribe im Überläbensmodus. Bitte Erwartige entsprechend aapasse."
+    }
+  },
+  {
+    "id": 3,
+    "tags": ["monday", "coffee"],
+    "content": {
+      "en": "Sent from a caffeine-deprived state.",
+      "de": "Gesendet aus einem koffeinarmen Zustand.",
+      "ch": "Gschickt imene akute Koffein-Notstand."
+    }
+  },
+  {
+    "id": 4,
+    "tags": ["monday", "morning"],
+    "content": {
+      "en": "Composed with 12% battery and 3% enthusiasm.",
+      "de": "Verfasst mit 12% Akku und 3% Enthusiasmus.",
+      "ch": "Gschribe mit 12% Batterie und 3% Motivation."
+    }
+  },
+  {
+    "id": 5,
+    "tags": ["monday", "errors"],
+    "content": {
+      "en": "Sent on a Monday. Grammatical errors are a feature, not a bug.",
+      "de": "Montags versendet. Rechtschreibfehler sind gewollt, nicht Zufall.",
+      "ch": "Am Mäntig gschickt. Fähler sind Absicht, nöd Unfau."
+    }
+  },
+  {
+    "id": 6,
+    "tags": ["midweek", "meetings"],
+    "content": {
+      "en": "Still here. Still wondering why this wasn't an email.",
+      "de": "Immer noch hier. Frage mich immer noch, warum das kein E-Mail war.",
+      "ch": "Immer no da. Frag mi immer no, warum das keis Mail gsi isch."
+    }
+  },
+  {
+    "id": 7,
+    "tags": ["midweek", "meetings"],
+    "content": {
+      "en": "Sent between meetings that could have been Slack messages.",
+      "de": "Gesendet zwischen Meetings, die Slack-Nachrichten hätten sein können.",
+      "ch": "Gschickt zwüsche Meetings, wo eigentlich Teams-Nachricht hätte chönne sii."
+    }
+  },
+  {
+    "id": 8,
+    "tags": ["midweek", "passive-aggressive"],
+    "content": {
+      "en": "As per my last email (but nicer this time).",
+      "de": "Wie bereits erwähnt (aber diesmal freundlicher).",
+      "ch": "Wie scho gschribe (aber s'mal ono fründlich)."
+    }
+  },
+  {
+    "id": 9,
+    "tags": ["midweek", "coffee"],
+    "content": {
+      "en": "Powered by spite and instant coffee.",
+      "de": "Angetrieben von Trotz und Instantkaffee.",
+      "ch": "Atribe vo Sturheit und Nescafé."
+    }
+  },
+  {
+    "id": 10,
+    "tags": ["midweek", "burnout"],
+    "content": {
+      "en": "Sent from somewhere between optimism and burnout.",
+      "de": "Gesendet irgendwo zwischen Optimismus und Burnout.",
+      "ch": "Gschickt irgendwo zwüsche Optimismus und totaler Erschöpfig."
+    }
+  },
+  {
+    "id": 11,
+    "tags": ["friday", "weekend"],
+    "content": {
+      "en": "Mentally already at the Apéro.",
+      "de": "Mental bereits beim Apéro.",
+      "ch": "Im Chopf scho bim Apéro."
+    }
+  },
+  {
+    "id": 12,
+    "tags": ["friday", "weekend"],
+    "content": {
+      "en": "Out of office in spirit, technically still here.",
+      "de": "Im Geiste schon weg, technisch noch hier.",
+      "ch": "Im Geist scho uf em Üetliberg, technisch no am Pult."
+    }
+  },
+  {
+    "id": 13,
+    "tags": ["friday", "weekend"],
+    "content": {
+      "en": "Sent with 98% weekend energy, 2% work capacity.",
+      "de": "Gesendet mit 98% Wochenendenergie, 2% Arbeitskapazität.",
+      "ch": "Gschickt mit 98% Wuchenänd-Energie, 2% Schaffe-Kapazität."
+    }
+  },
+  {
+    "id": 14,
+    "tags": ["friday", "weekend"],
+    "content": {
+      "en": "Please don't ask me to think hard. It's Friday.",
+      "de": "Bitte nichts Kompliziertes mehr. Es ist Freitag.",
+      "ch": "Bitte nüt Kompliziertes meh. Es isch Friitig."
+    }
+  },
+  {
+    "id": 15,
+    "tags": ["friday", "weekend"],
+    "content": {
+      "en": "Autoreply: Brain has left for the weekend. Body still pending.",
+      "de": "Automatische Antwort: Gehirn ist bereits im Wochenende. Körper noch ausstehend.",
+      "ch": "Automaatischi Antwort: Hirni isch scho im Wuchenänd. Körper wartet no."
+    }
+  },
+  {
+    "id": 16,
+    "tags": ["nudge", "passive-aggressive"],
+    "content": {
+      "en": "Gently circling back on this. Like a polite vulture.",
+      "de": "Komme höflich darauf zurück. Wie ein freundlicher Geier.",
+      "ch": "Chunne höflich druuf zrugg. Wie en fründliche Geier."
+    }
+  },
+  {
+    "id": 17,
+    "tags": ["nudge", "passive-aggressive"],
+    "content": {
+      "en": "Just following up, in case my last email got lost in the void.",
+      "de": "Nur zur Erinnerung, falls meine letzte E-Mail im Nichts verschwunden ist.",
+      "ch": "Nume zur Erinnerig, falls mis letscht Mail im Nirvana verschbunde isch."
+    }
+  },
+  {
+    "id": 18,
+    "tags": ["nudge", "passive-aggressive"],
+    "content": {
+      "en": "Per my previous email (said with a smile, I promise).",
+      "de": "Gemäss meiner vorherigen E-Mail (mit einem Lächeln, versprochen).",
+      "ch": "Wie i mim letschte Mail gschribe ha (mit Schmunzle, versproche)."
+    }
+  },
+  {
+    "id": 19,
+    "tags": ["nudge", "passive-aggressive"],
+    "content": {
+      "en": "Resending with optimism and a hint of desperation.",
+      "de": "Erneut gesendet mit Optimismus und einem Hauch Verzweiflung.",
+      "ch": "Nomol gschickt mit Optimismus und emene Hauch Verzwiflig."
+    }
+  },
+  {
+    "id": 20,
+    "tags": ["nudge", "waiting"],
+    "content": {
+      "en": "Still here. Still waiting. Still professional.",
+      "de": "Immer noch hier. Warte immer noch. Immer noch professionell.",
+      "ch": "Immer no da. Wart immer no. Immer no professionell."
+    }
+  },
+  {
+    "id": 21,
+    "tags": ["holiday", "ooo"],
+    "content": {
+      "en": "Out of office. Inbox will be ignored with prejudice.",
+      "de": "Abwesend. Postfach wird bewusst ignoriert.",
+      "ch": "Bin weg. Postfach wird absichtlich ignoriert."
+    }
+  },
+  {
+    "id": 22,
+    "tags": ["holiday", "ooo"],
+    "content": {
+      "en": "Gone. Don't call, don't write, don't even think about it.",
+      "de": "Weg. Nicht anrufen, nicht schreiben, nicht mal daran denken.",
+      "ch": "Weg. Nöd aalüte, nöd schriibe, nöd mal dra dänke."
+    }
+  },
+  {
+    "id": 23,
+    "tags": ["holiday", "ooo"],
+    "content": {
+      "en": "Currently unreachable and loving every minute of it.",
+      "de": "Derzeit unerreichbar und geniesse jede Minute davon.",
+      "ch": "Momentan unerreichbar und gniesse jedi Sekunde defür."
+    }
+  },
+  {
+    "id": 24,
+    "tags": ["holiday", "ooo"],
+    "content": {
+      "en": "Out until [date]. Your email will age like fine wine in my inbox.",
+      "de": "Abwesend bis [Datum]. Ihre E-Mail wird in meinem Postfach reifen wie ein guter Wein.",
+      "ch": "Weg bis [Datum]. Dis Mail wird i mim Postfach alte wie en guete Wii."
+    }
+  },
+  {
+    "id": 25,
+    "tags": ["holiday", "ooo"],
+    "content": {
+      "en": "On holiday. Emergency contact: literally anyone else.",
+      "de": "Im Urlaub. Notfallkontakt: buchstäblich jede andere Person.",
+      "ch": "I de Ferie. Notfallkontakt: buchstäblich jede anderi Person."
+    }
+  },
+  {
+    "id": 26,
+    "tags": ["monday", "coffee"],
+    "content": {
+      "en": "Operating on coffee and good intentions.",
+      "de": "Im Betrieb mit Kaffee und guten Vorsätzen.",
+      "ch": "Lauft mit Kafi und guete Vorsätz."
+    }
+  },
+  {
+    "id": 27,
+    "tags": ["monday", "morning"],
+    "content": {
+      "en": "Brain loading. Please wait.",
+      "de": "Gehirn wird geladen. Bitte warten.",
+      "ch": "Hirni ladet. Bitte warte."
+    }
+  },
+  {
+    "id": 28,
+    "tags": ["monday"],
+    "content": {
+      "en": "Monday version of myself.",
+      "de": "Die Montagsversion von mir.",
+      "ch": "Mini Montags-Version."
+    }
+  },
+  {
+    "id": 29,
+    "tags": ["monday", "coffee"],
+    "content": {
+      "en": "Sent before my second coffee.",
+      "de": "Gesendet vor dem zweiten Kaffee.",
+      "ch": "Gschickt vor em zweite Kafi."
+    }
+  },
+  {
+    "id": 30,
+    "tags": ["monday"],
+    "content": {
+      "en": "Present, but only technically.",
+      "de": "Anwesend, aber nur technisch.",
+      "ch": "Da, aber nur technisch."
+    }
+  },
+  {
+    "id": 31,
+    "tags": ["midweek", "meetings"],
+    "content": {
+      "en": "This meeting could have been an email.",
+      "de": "Dieses Meeting hätte eine E-Mail sein können.",
+      "ch": "Das Meeting hätt e Mail chöne sii."
+    }
+  },
+  {
+    "id": 32,
+    "tags": ["midweek", "meetings"],
+    "content": {
+      "en": "Surviving on calendar invites.",
+      "de": "Überlebe dank Kalendereinladungen.",
+      "ch": "Überlebe dank Kalendereiladige."
+    }
+  },
+  {
+    "id": 33,
+    "tags": ["midweek", "coffee"],
+    "content": {
+      "en": "Per my last coffee.",
+      "de": "Gemäss meinem letzten Kaffee.",
+      "ch": "Gmäss mim letzte Kafi."
+    }
+  },
+  {
+    "id": 34,
+    "tags": ["midweek"],
+    "content": {
+      "en": "Inbox zero remains a lifestyle goal.",
+      "de": "Inbox Zero bleibt ein Lebensziel.",
+      "ch": "Inbox Zero isch es Läbensziel."
+    }
+  },
+  {
+    "id": 35,
+    "tags": ["midweek", "meetings"],
+    "content": {
+      "en": "Mid-week and fully booked.",
+      "de": "Mitte der Woche und komplett ausgebucht.",
+      "ch": "Mittwuch und komplett verplant."
+    }
+  },
+  {
+    "id": 36,
+    "tags": ["friday", "weekend"],
+    "content": {
+      "en": "Mentally at the Apéro.",
+      "de": "Gedanklich bereits beim Apéro.",
+      "ch": "Im Chopf scho bim Apéro."
+    }
+  },
+  {
+    "id": 37,
+    "tags": ["friday"],
+    "content": {
+      "en": "Replies may slow down after 15:00.",
+      "de": "Antworten verlangsamen sich ab 15:00 Uhr.",
+      "ch": "Antworte werded ab 3i langsamer."
+    }
+  },
+  {
+    "id": 38,
+    "tags": ["friday"],
+    "content": {
+      "en": "Available for light topics only.",
+      "de": "Nur noch für leichte Themen verfügbar.",
+      "ch": "Numme no für liechti Theme."
+    }
+  },
+  {
+    "id": 39,
+    "tags": ["friday", "weekend"],
+    "content": {
+      "en": "Weekend loading…",
+      "de": "Wochenende wird geladen …",
+      "ch": "Wucheänd ladet …"
+    }
+  },
+  {
+    "id": 40,
+    "tags": ["friday"],
+    "content": {
+      "en": "Functioning until further notice.",
+      "de": "Funktionsfähig bis auf Weiteres.",
+      "ch": "Funktioniert no bis uf Wiiters."
+    }
+  },
+  {
+    "id": 41,
+    "tags": ["nudge", "waiting"],
+    "content": {
+      "en": "Circling back politely.",
+      "de": "Höfliches Nachfassen.",
+      "ch": "Höflichs Nachfasse."
+    }
+  },
+  {
+    "id": 42,
+    "tags": ["nudge", "waiting", "friday"],
+    "content": {
+      "en": "Following up before the weekend does.",
+      "de": "Nachfassen, bevor das Wochenende kommt.",
+      "ch": "Frog no churz, bevor s Wucheänd chunnt."
+    }
+  },
+  {
+    "id": 43,
+    "tags": ["nudge", "waiting"],
+    "content": {
+      "en": "Just resurfacing this.",
+      "de": "Hole das kurz wieder hoch.",
+      "ch": "Hol das churz nomal ufe."
+    }
+  },
+  {
+    "id": 44,
+    "tags": ["nudge", "waiting"],
+    "content": {
+      "en": "In case this got buried.",
+      "de": "Falls das untergegangen ist.",
+      "ch": "Falls das ungergange isch."
+    }
+  },
+  {
+    "id": 45,
+    "tags": ["nudge", "waiting", "passive-aggressive"],
+    "content": {
+      "en": "Friendly reminder, still friendly.",
+      "de": "Freundliche Erinnerung, immer noch freundlich.",
+      "ch": "Fründlichi Erinnerig, immer no fründlich."
+    }
+  },
+  {
+    "id": 46,
+    "tags": ["holiday", "ooo"],
+    "content": {
+      "en": "Out of office. Back with fresh patience.",
+      "de": "Abwesend. Zurück mit neuer Geduld.",
+      "ch": "Abwäsend. Chume zrugg mit frischer Geduld."
+    }
+  },
+  {
+    "id": 47,
+    "tags": ["holiday", "ooo"],
+    "content": {
+      "en": "Currently unavailable and enjoying it.",
+      "de": "Aktuell nicht erreichbar und zufrieden damit.",
+      "ch": "Grad nöd erreichbar und zfride demit."
+    }
+  },
+  {
+    "id": 48,
+    "tags": ["holiday", "ooo"],
+    "content": {
+      "en": "Gone. Emails will age gracefully.",
+      "de": "Abwesend. E-Mails dürfen reifen.",
+      "ch": "Wäg. E-Mails dörfed chli riife."
+    }
+  },
+  {
+    "id": 49,
+    "tags": ["holiday", "ooo"],
+    "content": {
+      "en": "OOO with limited Wi-Fi and zero urgency.",
+      "de": "Abwesend mit wenig WLAN und null Dringlichkeit.",
+      "ch": "Abwäsend mit wenig WLAN und null Dringlichkeit."
+    }
+  },
+  {
+    "id": 50,
+    "tags": ["holiday", "ooo"],
+    "content": {
+      "en": "Back soon. Probably relaxed.",
+      "de": "Bald zurück. Wahrscheinlich entspannter.",
+      "ch": "Bald zrugg. Wahrschinli entspannter."
+    }
+  }
+]
